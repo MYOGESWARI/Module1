@@ -13,6 +13,19 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
+```
+a = int(input("Enter a Number:"))
+
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+```
+
 ## Output
 
+<img width="1392" height="237" alt="image" src="https://github.com/user-attachments/assets/88a8cefc-76a4-407e-8afa-256302777bb6" />
+
+
 ## Result
+Thus the Python program to check whether the given number is **even** or **odd** using `if...else` statements. is Done Successfully
